@@ -7,7 +7,7 @@
   "author": "Santo Pfingsten",
   "license": "Zlib",
   "dependencies": {
-    "stylelint": "^13.2.1",
+    "stylelint": "^17.14.1",
     "stylelint-config-prettier": "^8.0.1"
   }
 }
